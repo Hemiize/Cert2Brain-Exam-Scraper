@@ -1,16 +1,6 @@
-﻿# cert2brain Downloader — C2B DL
+﻿# cert2brain Exam Scraper — C2B DL
 
-```
-  ████████ ████████ ███████       ███████   ██
-  ██             ██ ██    ██      ██    ██  ██
-  ██        ███████ ███████       ██    ██  ██
-  ██       ██       ██    ██      ██    ██  ██
-  ████████ ████████ ███████       ███████   ████████
-```
-
-> **C E R T 2 B R A I N   D O W N L O A D E R**  
-> v2.0 · cert2brain.com  
-> by **Hemiize** · [github.com/Hemiize/Cert2Brain-Exam-Scraper](https://github.com/Hemiize/Cert2Brain-Exam-Scraper)
+<img width="637" height="247" alt="grafik" src="https://github.com/user-attachments/assets/950dd66f-7e17-42b3-b774-3100fd86e5af" />
 
 ---
 
