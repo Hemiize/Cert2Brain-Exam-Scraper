@@ -56,20 +56,12 @@ Automates downloading exam questions from **cert2brain.com** and generates a str
 | **cert2brain Premium Account** | ⚠️ **Mandatory.** Free accounts only get the first 10 questions. |
 | Windows 10 / 11 | Only tested platform |
 | Python 3.10+ | [python.org](https://www.python.org/downloads/) |
-| playwright >= 1.61.0 | Installed automatically via ``start.bat`` |
-| fpdf2 >= 2.8.7 | Installed automatically via ``start.bat`` |
+| playwright >= 1.61.0 | `pip install playwright` |
+| fpdf2 >= 2.8.7 | `pip install fpdf2` |
 
 ---
 
 ## Setup
-
-### Option A — Automatic (Windows)
-
-Double-click **`start.bat`**.
-
-It installs all missing dependencies and launches the downloader.
-
-### Option B — Manual
 
 ```bat
 python -m pip install -r requirements.txt
@@ -113,7 +105,6 @@ Each generated PDF contains:
 release/
 ├── cert2brain_downloader.py   # Main script
 ├── requirements.txt           # Python dependencies
-├── start.bat                  # Windows launcher (auto-setup + start)
 └── README.md                  # This file
 ```
 
