@@ -1,0 +1,16 @@
+# Generated output (can be large; contains downloaded exam content)
+c2b-library/
+c2b-site/
+Exam_*.html
+Exam_*.json
+Exam_*.pdf
+*.rules.json
+ab620_rules.json
+progress-*.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Personal study notes built from the paid question bank
+make_ab620_study_guide.py
